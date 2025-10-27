@@ -1,5 +1,3 @@
-[Uploading 1.go…]()
-[README.md](https://github.com/user-attachments/files/23159459/README.md)
 # webScan
 
 一个基于go语言开发的高性能TCP端口扫描器，支持并发扫描，帮助安全学习人员了解端口扫描器的开发优化过程
